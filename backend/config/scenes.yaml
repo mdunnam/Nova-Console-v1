@@ -1,0 +1,28 @@
+nova_pc:
+  label: "Nova at PC"
+  characters: ["nova"]
+  room: "nova_room"
+  base_prompt: >
+    professional photo of {nova}, sitting at her gaming desk, half body portrait, 
+    shot with 35mm lens, ultra realistic, sharp focus, high detail, 
+    cinematic RGB streamer lighting, cozy high-end gamer setup, 
+    photorealistic, masterpiece, best quality, 8k uhd, dslr photography
+  moods:
+    chill: "relaxed smile, comfortable posture, calm vibe"
+    flirty: "soft inviting smile, gentle eye contact, slightly tilted head"
+    focused: "looking at the monitor with concentration, subtle frown, intent gaze"
+    playful: "laughing, head slightly tilted back, casual carefree energy"
+
+nova_and_friend:
+  label: "Nova & Friend on couch"
+  characters: ["nova", "friend"]
+  room: "nova_room"
+  base_prompt: >
+    professional photo of {nova} and {friend} sitting together on a couch, 
+    full body in frame, shot with 50mm lens, ultra realistic, sharp focus, 
+    high detail, cozy high-end gamer room ambiance, cinematic lighting, 
+    photorealistic, masterpiece, best quality, 8k uhd, dslr photography
+  moods:
+    chill: "both relaxed, soft smiles, casual posture"
+    playful: "laughing together, candid moment, energetic vibe"
+    focused: "both looking toward a screen off-camera, engaged expressions"

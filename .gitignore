@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# ComfyUI - exclude entire directory (it's a separate git repo)
+comfyui/
+
+# Generated images
+backend/data/generated/
+backend/data/images/*
+!backend/data/images/.gitkeep
+
+# Logs
+*.log

@@ -1,0 +1,13 @@
+nova:
+  token: "nova_girl"
+  style_prompt: >
+    beautiful young woman, soft glam look, long flowing auburn hair, expressive hazel eyes, 
+    fit athletic body, natural flawless makeup, modern streamer aesthetic, 
+    detailed facial features, photorealistic skin texture, professional photography quality
+
+friend:
+  token: "friend_girl"
+  style_prompt: >
+    beautiful young woman, long brunette hair, playful warm expression, bright eyes, 
+    athletic toned build, casual comfy streetwear clothes, detailed facial features, 
+    photorealistic skin texture, professional photography quality
